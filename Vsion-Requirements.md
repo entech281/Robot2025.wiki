@@ -1,6 +1,6 @@
 Vision Requirements
 
-= Vision/Data
+Vision/Data
 ====================
 * Capture 2d target from 15 feet
 * send telementry via networktables at a rate >= 70fps
@@ -14,7 +14,7 @@ Vision Requirements
 * See both feed station and reef tag
 * see reef tag even with bumper touching
 
-= Reliability
+Reliability
 ====================
 * Mount SDCard read only
 * allow configuring camera properties from the robot code (ideally during init so we can do it more than once/different in auto/tele)
